@@ -1,0 +1,6 @@
+Git 教程 | 菜鸟教程
+Git 教程 Git是一个开源的分布式版本控制系统,用于敏捷高效地处理任何或小或大的项目。 Git 是 Linus Torvalds 为了帮助管理 Linux 内核开发而开发的一个开放源码...
+www.runoob.com/git/git...  - 百度快照
+Git for Windows
+We bring the awesome Git VCS to Windows... Git for Windows focuses on offering a lightweight, native set of tools that bring the full feature set of...
+git-for-windows.github...  - 百度快照 - 翻译此页
